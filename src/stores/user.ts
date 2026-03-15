@@ -1,6 +1,5 @@
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
-import { post } from '../utils/request';
 
 // 用户信息接口
 interface UserInfo {
@@ -16,11 +15,7 @@ interface LoginParams {
   password: string;
 }
 
-// 登录响应接口
-interface LoginResponse {
-  token: string;
-  userInfo: UserInfo;
-}
+
 
 export const useUserStore = defineStore('user', () => {
   // State

@@ -49,8 +49,7 @@
 
 <script setup lang="ts">
 import { ref, reactive, onMounted } from 'vue';
-import { ElMessage, ElMessageBox } from 'element-plus';
-import { post } from '../utils/request';
+import { ElMessage } from 'element-plus';
 
 const formRef = ref();
 const loading = ref(false);
